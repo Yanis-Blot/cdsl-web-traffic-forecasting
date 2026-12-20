@@ -3,4 +3,3 @@ website-access-logs-public/
 .ipynb_checkpoints/
 .venv/
 __pycache__/
-outputs/
